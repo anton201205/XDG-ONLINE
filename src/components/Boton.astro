@@ -1,0 +1,35 @@
+---
+const { texto = "Click", tipo = "primary" } = Astro.props;
+---
+
+<button class={`btn ${tipo}`}>
+  {texto}
+</button>
+
+<style>
+  .btn {
+    border: none;
+    padding: 18px 45px;
+    border-radius: 14px;
+    font-weight: 800;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+
+  .primary {
+    background: white;
+    color: black;
+  }
+
+  .primary:hover {
+    background: #cbd5e1;
+    transform: translateY(-2px);
+  }
+
+  .secondary {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+  }
+</style>
